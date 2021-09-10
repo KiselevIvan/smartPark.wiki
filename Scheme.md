@@ -1,1 +1,1 @@
-![](https://cloclo52.cldmail.ru/public/view/7YPtRRktS2pAyxpCp9SzA67AMimS9Hi6SVD6utZoWHss92LdrXrCERQwax8A5ow9xDZ7VF/no/Schematic_smartPark_Sheet-1_20190915182624.png)
+[![Schematic-smart-Park-Sheet-1-20190915182624.png](https://i.postimg.cc/7LXB69Bd/Schematic-smart-Park-Sheet-1-20190915182624.png)](https://postimg.cc/zLbw2CYF)
