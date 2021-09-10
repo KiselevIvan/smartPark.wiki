@@ -1,0 +1,1 @@
+![](https://cloud.mail.ru/public/K4hb%2FdWAcLjDB1)
