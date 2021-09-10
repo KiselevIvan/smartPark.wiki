@@ -1,1 +1,1 @@
-![](https://cloud.mail.ru/public/K4hb%2FdWAcLjDB1)
+![](https://cloclo52.cloud.mail.ru/weblink/view/K4hb/dWAcLjDB1?etag=F8867FB283F35A3D9E1D9164F16726EC6977C320)
